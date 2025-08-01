@@ -1,3 +1,8 @@
+---
+layout: default
+title: Privacy Policy
+---
+
 # Chrome Extension Privacy Policy
 
 ## Data Collection and Sharing
